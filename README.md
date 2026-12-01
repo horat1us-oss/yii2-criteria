@@ -4,6 +4,7 @@
 [![Total Downloads](https://poser.pugx.org/horat1us/yii2-criteria/downloads)](https://packagist.org/packages/horat1us/yii2-criteria)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-criteria/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-criteria/actions/workflows/php.yml)
 [![codecov](https://codecov.io/gh/horat1us-oss/yii2-criteria/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-criteria)
+[![License](https://poser.pugx.org/horat1us/yii2-criteria/license)](https://packagist.org/packages/horat1us/yii2-criteria)
 
 This package helps dealing with multiple search params.  
 

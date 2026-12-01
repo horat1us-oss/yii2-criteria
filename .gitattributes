@@ -3,5 +3,6 @@
 /.gitignore export-ignore
 /.github export-ignore
 /phpunit.xml export-ignore
+/.php-cs-fixer.dist.php export-ignore
 /README.md export-ignore
 /CHANGELOG.md export-ignore
