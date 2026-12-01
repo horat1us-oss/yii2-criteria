@@ -6,3 +6,4 @@
 /.php-cs-fixer.dist.php export-ignore
 /README.md export-ignore
 /CHANGELOG.md export-ignore
+/codecov.yml export-ignore
