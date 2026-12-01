@@ -3,7 +3,6 @@
 namespace Horat1us\Yii\Criteria\Factories;
 
 use Horat1us\Yii\Criteria\Interfaces\CriteriaInterface;
-
 use yii\base;
 use yii\db;
 use yii\di;

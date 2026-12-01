@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Horat1us\Yii\Criteria\Tests;
 
@@ -45,7 +47,7 @@ class SelectCriteriaTest extends TestCase
         $criteria->fields = $fields;
         $criteria->selectKeys = $selectKeys;
 
-        $resultQuery = $criteria->apply(new db\Query);
+        $resultQuery = $criteria->apply(new db\Query());
         $this->assertEquals($expectedSelect, $resultQuery->select);
     }
 

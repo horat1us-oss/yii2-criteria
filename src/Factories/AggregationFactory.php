@@ -1,10 +1,8 @@
 <?php
 
-
 namespace Horat1us\Yii\Criteria\Factories;
 
 use Horat1us\Yii\Criteria\Entities\AggregationEntity;
-
 use yii\base\BaseObject;
 use yii\db\Query;
 
