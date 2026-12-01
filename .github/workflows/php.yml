@@ -1,4 +1,4 @@
-name: PHP Composer
+name: Test & Lint
 
 on:
   push:
@@ -11,7 +11,7 @@ jobs:
     runs-on: ${{ matrix.operating-system }}
     strategy:
       matrix:
-        operating-system: [ ubuntu-latest, macOS-latest ]
+        operating-system: [ ubuntu-latest ]
         php-versions: [ '8.4', '8.5' ]
     name: PHP ${{ matrix.php-versions }} Test on ${{ matrix.operating-system }}
     steps:
@@ -21,10 +21,12 @@ jobs:
         uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php-versions }}
-          ini-values: "post_max_size=128M"
+          coverage: xdebug
 
       - name: Check PHP Version
-        run: php -v
+        run: |
+          php -v
+          composer --version
 
       - name: Validate composer.json and composer.lock
         run: composer validate
@@ -37,13 +39,18 @@ jobs:
           key: ${{ runner.os }}-php-${{ matrix.php-versions }}-${{ hashFiles('**/composer.lock') }}
           restore-keys: |
             ${{ runner.os }}-php-${{ matrix.php-versions }}-
-
       - name: Install dependencies
         if: steps.composer-cache.outputs.cache-hit != 'true'
         run: composer install --prefer-dist --no-progress
 
-      - name: Run PHPCS linter
+      - name: Run PHP-CS-Fixer (PER-CS 3.0)
         run: composer run-script lint
 
       - name: Run PHPUnit tests
-        run: composer run-script test
+        run: composer run-script cover
+
+      - name: Upload coverage to CodeCov
+        uses: codecov/codecov-action@v7
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }} # not required for public repos
+          files: ./coverage.xml

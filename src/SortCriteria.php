@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Horat1us\Yii\Criteria;
 
@@ -51,7 +53,7 @@ class SortCriteria extends base\Model implements CriteriaInterface
             return is_string($field)
                 ? new SortEntity($field)
                 : new SortEntity($field['id'], array_key_exists('desc', $field) && $field['desc']);
-        }, (array)$this->fields);
+        }, (array) $this->fields);
 
         $sortKeys = $this->getSortKeys();
 

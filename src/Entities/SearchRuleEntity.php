@@ -8,14 +8,14 @@ namespace Horat1us\Yii\Criteria\Entities;
  */
 class SearchRuleEntity
 {
-    const OPERATOR_EQUALS = '=';
-    const OPERATOR_SMALLER = '<';
-    const OPERATOR_BIGGER = '>';
-    const OPERATOR_SMALLER_OR_EQUALS = '<=';
-    const OPERATOR_BIGGER_OR_EMAI = '>=';
-    const OPERATOR_NOT_EQUAL = '<>';
-    const OPERATOR_LIKE = 'like';
-    const OPERATOR_IN = 'in';
+    public const OPERATOR_EQUALS = '=';
+    public const OPERATOR_SMALLER = '<';
+    public const OPERATOR_BIGGER = '>';
+    public const OPERATOR_SMALLER_OR_EQUALS = '<=';
+    public const OPERATOR_BIGGER_OR_EMAI = '>=';
+    public const OPERATOR_NOT_EQUAL = '<>';
+    public const OPERATOR_LIKE = 'like';
+    public const OPERATOR_IN = 'in';
 
     /** @var string */
     protected $operator;

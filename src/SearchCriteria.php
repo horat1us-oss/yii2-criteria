@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Horat1us\Yii\Criteria;
 
@@ -25,7 +27,7 @@ class SearchCriteria extends base\Model implements CriteriaInterface
     public function __construct(
         db\Connection $connection,
         SearchRuleFactory $searchRuleFactory,
-        array $config = []
+        array $config = [],
     ) {
         parent::__construct($config);
 

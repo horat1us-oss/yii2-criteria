@@ -24,7 +24,7 @@ class SearchRuleFactory
 
         if (!is_array($searchRule)) {
             throw new \InvalidArgumentException(
-                'SearchRule have to be instance of ' . SearchRuleEntity::class . ' or to be an array'
+                'SearchRule have to be instance of ' . SearchRuleEntity::class . ' or to be an array',
             );
         }
 
